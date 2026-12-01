@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 54c54799-1115-4435-af60-ab90b98eb2f9]
 /* Service Worker — کش پوسته برای آفلاین + شبکه‌محور برای تازه‌ماندن */
 const CACHE = "finanzierung-v5";
 const API_CACHE = "finanzierung-api-v1";

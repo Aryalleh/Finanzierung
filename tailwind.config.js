@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 54c54799-1115-4435-af60-ab90b98eb2f9]
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ["./public/index.html", "./public/app.js"],
